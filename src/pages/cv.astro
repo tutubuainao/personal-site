@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageIntro from "../components/PageIntro.astro";
+---
+
+<Layout title="简历｜红泥小火炉" description="红泥小火炉的研究方向、项目经历与专业技能。">
+  <PageIntro index="07" eyebrow="CURRICULUM VITAE" title="一页简历，<br />也是一条<em>研究路径。</em>" intro="以下信息以当前站点已有内容为基础整理。具体履历与时间信息可在后续确认后继续补充。" />
+
+  <section class="section section-paper">
+    <div class="shell cv-layout">
+      <aside class="cv-aside" data-reveal>
+        <div class="cv-monogram">红泥</div>
+        <p>数学与统计学研究者<br />沈阳农业大学理学院<br />中国 · 沈阳</p>
+        <button class="button button-dark print-button" onclick="window.print()">打印本页 <span>↗</span></button>
+      </aside>
+      <div class="cv-main" data-reveal>
+        <section class="cv-section"><h2>Profile</h2><div class="cv-entry"><h3>研究简介</h3><p>关注动态数据中的结构变化与统计推断，研究兴趣覆盖网络时间序列、变点检测和数据可信度。重视可解释、可复现且边界清楚的方法。</p></div></section>
+        <section class="cv-section"><h2>Affiliation</h2><div class="cv-entry"><div class="cv-entry-header"><h3>沈阳农业大学理学院</h3><time>当前</time></div><p>数学 · 统计学 · 数据科学</p></div></section>
+        <section class="cv-section"><h2>Research</h2><div class="keyword-cloud"><span>网络时间序列</span><span>变点检测</span><span>统计推断</span><span>数据可信度</span><span>动态网络</span><span>可复现研究</span></div></section>
+        <section class="cv-section"><h2>Projects</h2><div><div class="cv-entry"><div class="cv-entry-header"><h3>数据可信度评价系统</h3><time>开发中</time></div><p>建立可解释的数据质量评价维度，并探索面向使用者的结果表达方式。</p></div><div class="cv-entry"><div class="cv-entry-header"><h3>结构变化观测台</h3><time>研究原型</time></div><p>比较动态数据中不同变化检测方法的响应与解释。</p></div></div></section>
+        <section class="cv-section"><h2>Approach</h2><div class="cv-entry"><h3>问题驱动 · 证据透明 · 表达清晰</h3><p>从问题而不是工具出发；记录数据与实验过程；同时陈述结果、假设与局限。</p></div></section>
+      </div>
+    </div>
+  </section>
+</Layout>

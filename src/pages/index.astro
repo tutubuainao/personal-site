@@ -1,74 +1,106 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import MathSurface from "../components/MathSurface.astro";
 ---
 
+<Layout title="红泥小火炉｜数学、统计与数据科学" pageClass="home-page">
+  <section class="home-hero" aria-labelledby="home-title">
+    <img class="hero-image" src="/images/research-landscape.webp" alt="山野纹理与统计曲线、网络节点交织的抽象画面" width="1536" height="1024" fetchpriority="high" />
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="hero-shell">
+      <div class="hero-meta"><span>MATHEMATICAL RESEARCH</span><span>SHENYANG · CHINA</span><span>EST. 2026</span></div>
+      <h1 id="home-title">看见变化，<span>理解<em>变化之间。</em></span></h1>
+      <div class="hero-bottom">
+        <p>红泥小火炉，数学与统计学研究者。关注时间如何留下结构，也关注我们怎样从噪声中得到可靠的判断。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/research">进入研究 <span>↗</span></a>
+          <a class="button button-outline" href="/about">关于我 <span>→</span></a>
+        </div>
+      </div>
+    </div>
+    <MathSurface />
+    <span class="hero-coordinate">41.8057° N / 123.4315° E</span>
+    <a class="hero-scroll" href="#directions">SCROLL TO EXPLORE <span>↓</span></a>
+  </section>
 
-<Layout title="徐春光 | 沈阳农业大学">
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>NETWORK TIME SERIES</span><span>CHANGE-POINT DETECTION</span><span>STATISTICAL INFERENCE</span><span>DATA RELIABILITY</span>
+      <span>NETWORK TIME SERIES</span><span>CHANGE-POINT DETECTION</span><span>STATISTICAL INFERENCE</span><span>DATA RELIABILITY</span>
+    </div>
+  </div>
 
+  <section class="section section-paper">
+    <div class="shell manifesto-grid" data-reveal>
+      <div class="manifesto-number"><strong>∞</strong><span>QUESTIONS<br />TO EXPLORE</span></div>
+      <div class="manifesto-copy">
+        <p class="eyebrow">A WAY OF SEEING</p>
+        <h2>把复杂的问题，<br />还原成可以<em>理解</em>的关系。</h2>
+        <p>统计不只是公式与结论，它是一种在不确定中保持诚实的方式。这里记录研究、教学与实践，也收藏那些尚未有答案、却值得继续追问的问题。</p>
+      </div>
+    </div>
+  </section>
 
-<section>
+  <section class="section section-dark" id="directions" aria-labelledby="research-title">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal>
+        <div>
+          <p class="eyebrow light">SELECTED DIRECTIONS</p>
+          <h2 class="section-title" id="research-title">正在思考的事</h2>
+        </div>
+        <a class="text-link light" href="/research">查看全部研究 <span>↗</span></a>
+      </div>
+      <div class="research-grid">
+        <a class="research-card" href="/research#network" data-reveal>
+          <div class="card-top"><span>01 / NETWORK</span><i></i></div>
+          <div class="mini-viz network" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h3>网络时间序列</h3>
+          <p>当个体彼此连接，时间上的变化就不再孤立。理解关系如何塑造趋势。</p>
+        </a>
+        <a class="research-card" href="/research#change-point" data-reveal>
+          <div class="card-top"><span>02 / CHANGE</span><i></i></div>
+          <div class="mini-viz breakpoint" aria-hidden="true"><i style="--h:30%"></i><i style="--h:38%"></i><i style="--h:34%"></i><i style="--h:43%"></i><i style="--h:40%"></i><i style="--h:46%"></i><i style="--h:75%"></i><i style="--h:88%"></i><i style="--h:67%"></i><i style="--h:91%"></i></div>
+          <h3>变点检测</h3>
+          <p>寻找系统悄然改变的那一刻，并判断它究竟是结构转折，还是随机波动。</p>
+        </a>
+        <a class="research-card" href="/research#reliability" data-reveal>
+          <div class="card-top"><span>03 / TRUST</span><i></i></div>
+          <div class="mini-viz contours" aria-hidden="true"></div>
+          <h3>数据可信度</h3>
+          <p>从来源、缺失到异常，建立可解释的评价路径，让结论经得起追问。</p>
+        </a>
+      </div>
+    </div>
+  </section>
 
-<h1>
-徐春光
-</h1>
+  <section class="section section-light" aria-labelledby="notes-title">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal>
+        <div>
+          <p class="eyebrow">FIELD NOTES</p>
+          <h2 class="section-title" id="notes-title">研究之外，<br />也是生活之中</h2>
+        </div>
+        <p class="section-copy">一些正在形成的观察：关于模型、方法，以及研究过程中那些值得被认真记下的小事。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-image" data-reveal>
+          <img src="/images/research-landscape.webp" alt="抽象地形、时间曲线与网络结构" width="1536" height="1024" loading="lazy" />
+          <div class="feature-caption"><strong>结构从来不是静止的</strong><span>VISUAL STUDY · 001</span></div>
+        </div>
+        <div class="note-list" data-reveal>
+          <a class="note-item" href="/blog#noise"><span>01 / 札记</span><div><h3>噪声也有形状</h3><p>如何在不确定中，保留对复杂性的敬意。</p></div><b>↗</b></a>
+          <a class="note-item" href="/blog#change"><span>02 / 札记</span><div><h3>改变发生之前</h3><p>关于趋势、预警与事后解释的一些思考。</p></div><b>↗</b></a>
+          <a class="note-item" href="/blog#model"><span>03 / 方法</span><div><h3>一个模型的边界</h3><p>答案之外，更重要的是知道何时不该相信它。</p></div><b>↗</b></a>
+          <a class="note-item" href="/teaching"><span>04 / 教学</span><div><h3>把公式变回直觉</h3><p>理解先于计算，问题先于方法。</p></div><b>↗</b></a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-
-<h2>
-沈阳农业大学理学院
-</h2>
-
-
-<p>
-数学 · 统计学 · 数据科学
-</p>
-
-
-</section>
-
-
-
-<section>
-
-<h2>
-研究方向
-</h2>
-
-
-<ul>
-
-<li>
-网络时间序列分析
-</li>
-
-<li>
-变点检测与统计推断
-</li>
-
-
-
-</ul>
-
-
-</section>
-
-
-
-<section>
-
-
-<h2>
-近期项目
-</h2>
-
-
-<p>
-农业数据可信度评价系统
-</p>
-<p>
-监控？？
-</p>
-
-</section>
-
-
+  <section class="quote-band">
+    <div class="shell" data-reveal>
+      <p>“好的模型，不替世界说话，<br />只是让我们更认真地倾听。”</p>
+      <small>RED CLAY STOVE · A WORKING NOTE</small>
+    </div>
+  </section>
 </Layout>

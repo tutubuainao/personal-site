@@ -1,0 +1,33 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageIntro from "../components/PageIntro.astro";
+---
+
+<Layout title="教学｜红泥小火炉" description="统计学、数据分析与研究方法的教学理念和学习材料。">
+  <PageIntro index="04" eyebrow="TEACHING / LEARNING" title="先理解问题，<br />再选择<em>方法。</em>" intro="教学不是把知识搬运得更快，而是帮助学习者建立一套可以独立判断的思维路径。" />
+
+  <section class="section section-paper">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal><div><p class="eyebrow">LEARNING MODULES</p><h2 class="section-title">从直觉走向推断</h2></div><p class="section-copy">以下是正在整理的内容方向。具体课程安排与讲义会在确认后更新。</p></div>
+      <div class="course-grid">
+        <article class="course-card" data-reveal><span>MODULE 01 / FOUNDATION</span><h2>统计思维基础</h2><p>从样本、偏差与不确定性出发，理解统计问题的语言和边界。</p></article>
+        <article class="course-card" data-reveal><span>MODULE 02 / DYNAMIC</span><h2>时间序列分析</h2><p>观察依赖、趋势与结构变化，把“随时间发生”转化为可分析的问题。</p></article>
+        <article class="course-card" data-reveal><span>MODULE 03 / PRACTICE</span><h2>数据分析实践</h2><p>从数据清理到结果表达，建立可追溯、可复现的完整分析过程。</p></article>
+        <article class="course-card" data-reveal><span>MODULE 04 / RESEARCH</span><h2>研究方法与写作</h2><p>练习提出问题、组织证据、陈述限制，并让文字服务于清晰的推理。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal><div><p class="eyebrow">OPEN RESOURCES</p><h2 class="section-title">学习材料</h2></div><p class="section-copy">不堆砌下载链接，只保留能够帮助理解、复习和继续探索的内容。</p></div>
+      <div class="resource-list">
+        <article class="resource-card" data-reveal><span>01 / NOTES</span><h3>概念卡片</h3><p>用一页纸梳理一个核心概念。</p></article>
+        <article class="resource-card" data-reveal><span>02 / EXAMPLES</span><h3>可运行示例</h3><p>从数据与代码观察方法如何工作。</p></article>
+        <article class="resource-card" data-reveal><span>03 / QUESTIONS</span><h3>思考清单</h3><p>比标准答案更值得保留的问题。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band"><div class="shell" data-reveal><p>公式会被忘记，<br />判断问题的方式会留下来。</p><small>TEACHING NOTE · 01</small></div></section>
+</Layout>

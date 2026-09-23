@@ -1,0 +1,28 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageIntro from "../components/PageIntro.astro";
+---
+
+<Layout title="项目｜红泥小火炉" description="统计研究、数据可信度和可复现分析相关项目。">
+  <PageIntro index="05" eyebrow="PROJECTS / PRACTICE" title="让方法离开纸面，<br />进入<em>真实问题。</em>" intro="项目是理论与现实彼此校准的地方。这里保留问题、过程与阶段性结果，而不只展示一个漂亮的终点。" />
+
+  <section class="section section-paper">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal><div><p class="eyebrow">SELECTED PROJECTS</p><h2 class="section-title">进行中的实践</h2></div><p class="section-copy">内容按实际进度标注为“开发中”“原型”或“概念”，避免把尚未完成的工作包装成成品。</p></div>
+      <div class="project-stack">
+        <article class="project-card" data-reveal>
+          <div class="project-visual image"><img src="/images/research-landscape.webp" alt="抽象的数据关系与变化曲线" width="1536" height="1024" loading="lazy" /></div>
+          <div class="project-copy"><div class="project-meta"><span>01 / SYSTEM</span><span>开发中</span></div><h2>数据可信度<br />评价系统</h2><p>从完整性、一致性、异常程度与来源记录等维度组织评价指标，为数据使用者提供可追溯、可解释的质量判断。</p><div class="project-tags"><span>DATA QUALITY</span><span>INTERPRETABILITY</span><span>VISUALIZATION</span></div></div>
+        </article>
+        <article class="project-card" data-reveal>
+          <div class="project-visual chart"><div class="radar" aria-hidden="true"><i></i></div></div>
+          <div class="project-copy"><div class="project-meta"><span>02 / PROTOTYPE</span><span>研究原型</span></div><h2>结构变化<br />观测台</h2><p>面向动态网络和多变量时间序列的探索界面，用一致的视觉语言比较不同检测方法对变化位置与幅度的判断。</p><div class="project-tags"><span>CHANGE POINT</span><span>NETWORK</span><span>EXPLORATION</span></div></div>
+        </article>
+        <article class="project-card" data-reveal>
+          <div class="project-visual signal"><div class="wave" aria-hidden="true"><i style="--h:22%;--d:-.2s"></i><i style="--h:34%;--d:-.8s"></i><i style="--h:58%;--d:-.5s"></i><i style="--h:42%;--d:-1.1s"></i><i style="--h:70%;--d:-.4s"></i><i style="--h:88%;--d:-.9s"></i><i style="--h:46%;--d:-.6s"></i><i style="--h:62%;--d:-1.3s"></i><i style="--h:31%;--d:-.1s"></i><i style="--h:54%;--d:-.7s"></i><i style="--h:79%;--d:-1s"></i><i style="--h:38%;--d:-.3s"></i></div></div>
+          <div class="project-copy"><div class="project-meta"><span>03 / WORKFLOW</span><span>概念</span></div><h2>可复现研究<br />工作流</h2><p>把数据版本、参数设定、模拟结果和图表输出串成清晰的记录链，使每一次实验都能被复查，也能被未来的自己读懂。</p><div class="project-tags"><span>REPRODUCIBILITY</span><span>WORKFLOW</span><span>DOCUMENTATION</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</Layout>

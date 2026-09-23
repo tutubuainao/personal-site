@@ -1,0 +1,24 @@
+---
+interface Props {
+  index: string;
+  eyebrow: string;
+  title: string;
+  intro: string;
+}
+
+const { index, eyebrow, title, intro } = Astro.props;
+---
+
+<section class="page-intro">
+  <div class="page-intro-grid">
+    <p class="page-index">{index} / 07</p>
+    <div>
+      <p class="eyebrow light">{eyebrow}</p>
+      <h1 set:html={title}></h1>
+    </div>
+    <p class="page-lead">{intro}</p>
+  </div>
+  <div class="page-orbit" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </div>
+</section>

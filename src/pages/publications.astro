@@ -1,0 +1,30 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageIntro from "../components/PageIntro.astro";
+---
+
+<Layout title="论文与成果｜红泥小火炉" description="研究论文、工作材料与开放成果索引。">
+  <PageIntro index="03" eyebrow="PUBLICATIONS / OUTPUT" title="把思考，<br />变成可被<em>检验</em>的文字。" intro="这里将按正式论文、工作材料和开放成果整理研究输出。尚未定稿的内容会明确标注状态。" />
+
+  <section class="section section-paper">
+    <div class="shell">
+      <div class="section-heading-row" data-reveal>
+        <div><p class="eyebrow">RESEARCH INDEX</p><h2 class="section-title">成果索引</h2></div>
+        <p class="section-copy">页面目前展示正在整理的研究主题，不将研究札记伪装成已发表论文；正式书目信息会在确认后补充。</p>
+      </div>
+      <div class="filter-row" aria-label="成果分类" data-reveal><span class="tag active">全部</span><span class="tag">工作论文</span><span class="tag">研究札记</span><span class="tag">代码与数据</span></div>
+      <div class="publication-list">
+        <article class="publication-item" data-reveal><span class="status">WORK IN PROGRESS</span><div><h2>网络依赖下的结构变化：问题框架与方法笔记</h2><p>围绕动态关系、局部突变与整体转折建立统一的问题表述。</p></div><small>工作论文<br />持续整理中</small></article>
+        <article class="publication-item" data-reveal><span class="status">RESEARCH NOTE</span><div><h2>变点不只是一个时间：从检测到解释</h2><p>讨论定位误差、变化幅度与结论解释之间的关系。</p></div><small>方法札记<br />内部版本</small></article>
+        <article class="publication-item" data-reveal><span class="status">OPEN MATERIAL</span><div><h2>可复现的时间序列实验模板</h2><p>用于记录数据版本、模拟设定、评价指标与实验输出的工作流。</p></div><small>代码与材料<br />计划开放</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-ink">
+    <div class="shell manifesto-grid" data-reveal>
+      <div class="manifesto-number"><strong>↗</strong><span>OPEN<br />SCIENCE</span></div>
+      <div class="manifesto-copy"><p class="eyebrow light">A PROMISE</p><h2>能公开的过程，<br />尽量不只留下<em>结论。</em></h2><p style="color:rgba(241,236,223,.6)">数据处理、实验设定和失败的尝试都构成研究的一部分。未来的成果条目将尽可能附上可复现材料。</p></div>
+    </div>
+  </section>
+</Layout>
