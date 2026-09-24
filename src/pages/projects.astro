@@ -3,25 +3,25 @@ import Layout from "../layouts/Layout.astro";
 import PageIntro from "../components/PageIntro.astro";
 ---
 
-<Layout title="项目｜红泥小火炉" description="网络时间序列、结构变化与可复现分析相关研究实践。">
-  <PageIntro index="05" eyebrow="PROJECTS / PRACTICE" title="让方法离开纸面，<br />进入<em>真实问题。</em>" intro="项目是理论与现实彼此校准的地方。这里保留问题、过程与阶段性结果，而不只展示一个漂亮的终点。" />
+<Layout title="项目｜红泥小火炉" description="部署在个人服务器上的三个独立应用项目。">
+  <PageIntro index="05" eyebrow="PROJECTS / APPLICATIONS" title="把想法做出来，<br />也让它们<em>真正运行。</em>" intro="这里收录部署在服务器上的独立应用。它们作为作品单独展示，与个人学术主页中的研究方向分开记录。" />
 
   <section class="section section-paper">
     <div class="shell">
-      <div class="section-heading-row" data-reveal><div><p class="eyebrow">SELECTED PROJECTS</p><h2 class="section-title">进行中的实践</h2></div><p class="section-copy">内容按实际进度标注为“开发中”“原型”或“概念”，避免把尚未完成的工作包装成成品。</p></div>
+      <div class="section-heading-row" data-reveal><div><p class="eyebrow">LIVE ON SERVER</p><h2 class="section-title">在线项目</h2></div><p class="section-copy">三个项目均已在腾讯云服务器上运行。点击任意项目卡片即可在新窗口打开。</p></div>
       <div class="project-stack">
-        <article class="project-card" data-reveal>
-          <div class="project-visual image"><img src="/images/research-landscape.webp" alt="抽象的数据关系与变化曲线" width="1536" height="1024" loading="lazy" /></div>
-          <div class="project-copy"><div class="project-meta"><span>01 / EXPERIMENT</span><span>研究中</span></div><h2>网络时间序列<br />模拟实验</h2><p>围绕连接结构、时间依赖与局部扰动设计可控实验，观察不同机制如何改变整体动态与统计判断。</p><div class="project-tags"><span>TIME SERIES</span><span>NETWORK</span><span>SIMULATION</span></div></div>
-        </article>
-        <article class="project-card" data-reveal>
+        <a class="project-card" href="/fortune-bank/" target="_blank" rel="noopener" data-reveal>
+          <div class="project-visual bank"><div class="bank-visual" aria-hidden="true"><i>¥</i><i>＋</i><i>−</i><span>LEDGER / LIVE</span></div></div>
+          <div class="project-copy"><div class="project-meta"><span>01 / PARTY GAME</span><span>在线访问 ↗</span></div><h2>财富派对<br />多人电子银行桌游</h2><p>面向多人聚会场景的电子银行桌游，用在线账户与实时交互承载轻量、直接的游戏流程。</p><div class="project-tags"><span>MULTIPLAYER</span><span>WEB APP</span><span>GAME</span></div></div>
+        </a>
+        <a class="project-card" href="/corn/" target="_blank" rel="noopener" data-reveal>
           <div class="project-visual chart"><div class="radar" aria-hidden="true"><i></i></div></div>
-          <div class="project-copy"><div class="project-meta"><span>02 / PROTOTYPE</span><span>研究原型</span></div><h2>结构变化<br />观测台</h2><p>面向动态网络和多变量时间序列的探索界面，用一致的视觉语言比较不同检测方法对变化位置与幅度的判断。</p><div class="project-tags"><span>CHANGE POINT</span><span>NETWORK</span><span>EXPLORATION</span></div></div>
-        </article>
-        <article class="project-card" data-reveal>
+          <div class="project-copy"><div class="project-meta"><span>02 / DECISION SYSTEM</span><span>在线访问 ↗</span></div><h2>东北玉米螟<br />智能防控决策系统</h2><p>面向玉米螟防控场景的决策支持应用，集中呈现监测信息、风险判断与防控建议。</p><div class="project-tags"><span>DECISION SUPPORT</span><span>VISUALIZATION</span><span>AGRICULTURE</span></div></div>
+        </a>
+        <a class="project-card" href="/agri-trustv2/" target="_blank" rel="noopener" data-reveal>
           <div class="project-visual signal"><div class="wave" aria-hidden="true"><i style="--h:22%;--d:-.2s"></i><i style="--h:34%;--d:-.8s"></i><i style="--h:58%;--d:-.5s"></i><i style="--h:42%;--d:-1.1s"></i><i style="--h:70%;--d:-.4s"></i><i style="--h:88%;--d:-.9s"></i><i style="--h:46%;--d:-.6s"></i><i style="--h:62%;--d:-1.3s"></i><i style="--h:31%;--d:-.1s"></i><i style="--h:54%;--d:-.7s"></i><i style="--h:79%;--d:-1s"></i><i style="--h:38%;--d:-.3s"></i></div></div>
-          <div class="project-copy"><div class="project-meta"><span>03 / WORKFLOW</span><span>概念</span></div><h2>可复现研究<br />工作流</h2><p>把数据版本、参数设定、模拟结果和图表输出串成清晰的记录链，使每一次实验都能被复查，也能被未来的自己读懂。</p><div class="project-tags"><span>REPRODUCIBILITY</span><span>WORKFLOW</span><span>DOCUMENTATION</span></div></div>
-        </article>
+          <div class="project-copy"><div class="project-meta"><span>03 / ANALYSIS TOOL</span><span>在线访问 ↗</span></div><h2>农业数据<br />可信度检测</h2><p>面向农业数据的检测与分析工具，将多项检查结果组织为直观报告，辅助快速定位问题。</p><div class="project-tags"><span>DATA ANALYSIS</span><span>REPORTING</span><span>STREAMLIT</span></div></div>
+        </a>
       </div>
     </div>
   </section>
