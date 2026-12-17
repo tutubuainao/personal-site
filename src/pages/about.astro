@@ -1,51 +1,44 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import PageIntro from "../components/PageIntro.astro";
+
+const principles = [
+  { title: "清晰", text: "把方法、假设与结论的适用范围交代清楚。" },
+  { title: "诚实", text: "说明数据的局限，以及结论还有多少不确定性。" },
+  { title: "好奇", text: "遇到反常的结果，多问一步。它也许指向了一个更值得研究的问题。" },
+];
 ---
 
-<Layout title="关于｜红泥小火炉" description="关于红泥小火炉：研究兴趣、方法与正在关注的问题。">
-  <PageIntro index="01" eyebrow="ABOUT / PROFILE" title="关于我，<br />也关于<em>好奇心。</em>" intro="我把这里当作一间持续生火的小屋：放下研究中的问题，也留下思考慢慢变清晰的过程。" />
+<Layout title="关于｜红泥小火炉" description="关于红泥小火炉的研究兴趣和工作方式。">
+  <PageIntro title="关于我" intro="我是红泥小火炉，一名关注时间、结构与不确定性的数学与统计学研究者。" />
 
-  <section class="section section-paper">
-    <div class="shell editorial-grid">
-      <aside class="sticky-label" data-reveal>
-        <p class="eyebrow">A SHORT NOTE</p>
-        <p>数学 · 统计学 · 数据科学<br />沈阳农业大学理学院</p>
-      </aside>
-      <div data-reveal>
-        <p class="prose-lead">我是红泥小火炉，一名关注<em>时间、结构与不确定性</em>的研究者。</p>
-        <div class="prose-columns">
-          <p>我的兴趣落在数据随时间变化的地方：网络中的个体如何互相影响，系统何时真正发生改变，以及有限的观测能够支持怎样的判断。</p>
-          <p>我喜欢把抽象方法放回具体问题中检验。好的统计工作不仅要得到一个数字，也要说明这个数字从哪里来、依赖什么，又在哪些条件下不再成立。</p>
-          <p>“红泥小火炉”来自一种朴素的愿望：研究可以严谨，也可以温暖；结论需要锋利，交流却不必拒人千里。</p>
-          <p>这里仍在生长。页面中的研究记录、课程材料和项目说明会随着工作推进持续更新。</p>
-        </div>
-      </div>
+  <section class="section shell about-layout" aria-labelledby="profile-title">
+    <aside class="surface profile-panel">
+      <p class="label">所在机构</p>
+      <p class="profile-name">沈阳农业大学理学院</p>
+      <p>中国 · 沈阳</p>
+      <a class="section-link" href="/cv">查看简历</a>
+    </aside>
+    <div class="prose">
+      <h2 id="profile-title">我在研究什么</h2>
+      <p>我关心数据随时间变化时，网络中的个体如何互相影响，系统何时真正发生改变，以及有限的观测能够支持怎样的判断。</p>
+      <p>我喜欢把抽象方法放回具体问题中检验。一个统计结论应该说清楚它依据什么，在什么条件下成立。</p>
+      <p>“红泥小火炉”这个名字寄托了我对研究交流的期待：严谨，也温暖。</p>
+      <a class="section-link" href="/research">了解研究方向</a>
     </div>
   </section>
 
-  <section class="image-panel">
-    <img src="/images/research-landscape.webp" alt="自然结构与统计网络线条构成的抽象视觉" width="1536" height="1024" loading="lazy" />
-    <div class="image-panel-copy" data-reveal>
-      <h2>在宏观的趋势里，<br />不忽略每一个微小的变化。</h2>
-      <span>OBSERVE · QUESTION · VERIFY</span>
-    </div>
-  </section>
-
-  <section class="section section-light">
+  <section class="section section-tint" aria-labelledby="principles-title">
     <div class="shell">
-      <div class="section-heading-row" data-reveal>
-        <div><p class="eyebrow">WORKING PRINCIPLES</p><h2 class="section-title">我在意的三件事</h2></div>
-      </div>
-      <div class="value-grid">
-        <article class="value-card" data-reveal><span>01 / CLARITY</span><h3>清晰</h3><p>把复杂说清楚，而不是把简单说复杂。方法、假设与边界都应当被看见。</p></article>
-        <article class="value-card" data-reveal><span>02 / HONESTY</span><h3>诚实</h3><p>承认数据的局限，也承认答案的暂时性。可靠从不确定性的充分表达开始。</p></article>
-        <article class="value-card" data-reveal><span>03 / CURIOSITY</span><h3>好奇</h3><p>对反常结果多停留一会儿。许多真正有价值的问题，起初都不太整齐。</p></article>
+      <h2 id="principles-title">我在意的三件事</h2>
+      <div class="card-grid">
+        {principles.map(({ title, text }) => (
+          <article class="surface card">
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </article>
+        ))}
       </div>
     </div>
-  </section>
-
-  <section class="quote-band">
-    <div class="shell" data-reveal><p>研究是把“我觉得”<br />慢慢变成“我们知道”。</p><small>A PERSONAL MANIFESTO</small></div>
   </section>
 </Layout>

@@ -1,48 +1,54 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import PageIntro from "../components/PageIntro.astro";
+
+const topics = [
+  { id: "network", title: "网络时间序列", text: "研究多个相互关联的对象如何随时间共同演化，在依赖结构中区分局部波动与系统性趋势。" },
+  { id: "change-point", title: "变点检测", text: "识别生成机制发生改变的时刻，兼顾检测灵敏度、定位精度，以及高维场景中的可解释性。" },
+  { id: "inference", title: "高维统计推断", text: "研究变量数量增长时的估计、检验与不确定性表达，分析哪些统计结论在复杂的依赖结构下仍然成立。" },
+];
+
+const steps = [
+  { title: "观察", text: "从现象与异常出发，找出值得解释的结构。" },
+  { title: "建模", text: "明确关键关系、模型假设与适用范围。" },
+  { title: "验证", text: "用理论、模拟与真实数据检验方法。" },
+  { title: "解释", text: "说明结果成立的条件，并交代局限。" },
+];
 ---
 
-<Layout title="研究｜红泥小火炉" description="网络时间序列、变点检测、高维统计与统计推断研究方向。">
-  <PageIntro index="02" eyebrow="RESEARCH / DIRECTIONS" title="研究变化，<br />也研究<em>变化之间。</em>" intro="从时间序列到关系网络，我关心的是：复杂系统留下了什么信号，我们又能多可靠地读懂它。" />
+<Layout title="研究｜红泥小火炉" description="网络时间序列、变点检测与高维统计推断。">
+  <PageIntro title="研究方向" intro="我研究动态系统中的依赖关系、结构转折，以及统计结论的不确定性。" />
 
-  <section class="section section-paper">
-    <div class="shell">
-      <div class="section-heading-row" data-reveal>
-        <div><p class="eyebrow">CURRENT FOCUS</p><h2 class="section-title">三个彼此连接的方向</h2></div>
-        <p class="section-copy">这些方向共享同一条主线：描述动态结构，识别关键变化，并对结论的不确定性给出诚实的度量。</p>
-      </div>
-      <div class="focus-list">
-        <article class="focus-row" id="network" data-reveal><h2>网络时间序列</h2><p>研究多个相互关联的对象如何随时间共同演化，在依赖结构中区分局部波动与系统性趋势。</p><span>↗</span></article>
-        <article class="focus-row" id="change-point" data-reveal><h2>变点检测</h2><p>识别生成机制发生改变的时刻，兼顾检测灵敏度、定位精度，以及高维场景中的可解释性。</p><span>↗</span></article>
-        <article class="focus-row" id="inference" data-reveal><h2>高维统计推断</h2><p>研究变量数量增长时的估计、检验与不确定性表达，在复杂结构中保留稳定的统计解释。</p><span>↗</span></article>
-      </div>
+  <section class="section shell" aria-label="研究主题">
+    <div class="research-list">
+      {topics.map(({ id, title, text }) => (
+        <article class="research-row" id={id}>
+          <h2>{title}</h2>
+          <p>{text}</p>
+        </article>
+      ))}
     </div>
   </section>
 
-  <section class="section section-dark">
+  <section class="section section-tint" aria-labelledby="method-title">
     <div class="shell">
-      <div class="section-heading-row" data-reveal>
-        <div><p class="eyebrow light">FROM QUESTION TO EVIDENCE</p><h2 class="section-title">一条研究路径</h2></div>
-        <p class="section-copy">方法不是终点。每一步都要回到问题本身，确认结果是否仍然可理解、可复现、可检验。</p>
-      </div>
-      <div class="process-grid">
-        <article class="process-step" data-reveal><span>01 / OBSERVE</span><h3>观察</h3><p>从现象与异常出发，确认真正值得解释的结构。</p></article>
-        <article class="process-step" data-reveal><span>02 / MODEL</span><h3>建模</h3><p>把关键关系转写为假设明确、边界清楚的模型。</p></article>
-        <article class="process-step" data-reveal><span>03 / TEST</span><h3>验证</h3><p>用理论、模拟与真实数据共同检验方法的可靠性。</p></article>
-        <article class="process-step" data-reveal><span>04 / EXPLAIN</span><h3>解释</h3><p>说明结论成立的条件，也主动标出它无法回答的部分。</p></article>
-      </div>
+      <h2 id="method-title">从问题到证据</h2>
+      <ol class="card-grid four-columns">
+        {steps.map(({ title, text }) => (
+          <li class="surface card">
+            <h3>{title}</h3>
+            <p>{text}</p>
+          </li>
+        ))}
+      </ol>
     </div>
   </section>
 
-  <section class="section section-light">
-    <div class="shell manifesto-grid" data-reveal>
-      <div class="manifesto-number"><strong>?</strong><span>OPEN<br />QUESTION</span></div>
-      <div class="manifesto-copy">
-        <p class="eyebrow">NEXT QUESTION</p>
-        <h2>当网络本身也在变化，<br />我们如何定义一次<em>真正的转折</em>？</h2>
-        <p>这是目前最吸引我的问题之一。它同时涉及时间、关系与不确定性，也要求方法在复杂之外仍然保持可解释。</p>
-      </div>
+  <section class="section shell" aria-labelledby="question-title">
+    <div class="dark-panel">
+      <p class="label">正在思考</p>
+      <h2 id="question-title">当网络本身也在变化，如何定义一次真正的转折？</h2>
+      <p>这个问题同时涉及时间、关系与不确定性。</p>
     </div>
   </section>
 </Layout>

@@ -1,30 +1,34 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import PageIntro from "../components/PageIntro.astro";
+
+const notes = [
+  { id: "change", title: "改变发生之前", text: "趋势、预警与事后解释之间，并不是一条笔直的路。" },
+  { id: "model", title: "一个模型的边界", text: "会使用模型很重要，知道何时不该相信它同样重要。" },
+  { title: "把“显然”写清楚", text: "研究写作里最危险的词，或许正是那些看起来不需解释的词。" },
+];
 ---
 
 <Layout title="札记｜红泥小火炉" description="关于统计、模型、研究方法与日常观察的札记。">
-  <PageIntro index="06" eyebrow="NOTES / JOURNAL" title="还没成为论文的，<br /><em>先写下来。</em>" intro="札记保存思考的中间状态：不追求句句定论，但尽量让每一个问题都有来处。" />
+  <PageIntro title="研究札记" intro="记录关于统计、模型和研究写作的观察，以及尚在形成的想法。" />
 
-  <section class="section section-paper">
-    <div class="shell">
-      <article class="blog-feature" id="noise" data-reveal>
-        <div class="blog-feature-image"><img src="/images/research-landscape.webp" alt="连续曲线与网络节点构成的抽象视觉" width="1536" height="1024" loading="lazy" /></div>
-        <div class="blog-feature-copy"><span>FEATURED NOTE / 001</span><h2>噪声也有形状</h2><p>我们习惯把无法解释的部分都叫作噪声，但噪声并不总是空白。它可能暴露测量方式的局限，也可能提醒我们，原来的问题问得还不够准确。</p></div>
-      </article>
-
-      <div class="blog-grid">
-        <article class="blog-card" id="change" data-reveal><span>02 / OBSERVATION</span><h3>改变发生之前</h3><p>趋势、预警与事后解释之间，并不是一条笔直的路。</p></article>
-        <article class="blog-card" id="model" data-reveal><span>03 / METHOD</span><h3>一个模型的边界</h3><p>会使用模型很重要，知道何时不该相信它同样重要。</p></article>
-        <article class="blog-card" data-reveal><span>04 / WRITING</span><h3>把“显然”写清楚</h3><p>研究写作里最危险的词，或许正是那些看起来不需解释的词。</p></article>
+  <section class="section shell" aria-label="札记目录">
+    <article class="surface blog-feature" id="noise">
+      <img src="/images/research-landscape.webp" alt="" width="1536" height="1024" decoding="async" />
+      <div>
+        <p class="label">精选札记</p>
+        <h2>噪声也有形状</h2>
+        <p>我们习惯把无法解释的部分都叫作噪声，但噪声并不总是空白。它可能暴露测量方式的局限，也可能提醒我们，原来的问题问得还不够准确。</p>
       </div>
-    </div>
-  </section>
+    </article>
 
-  <section class="section section-light">
-    <div class="shell manifesto-grid" data-reveal>
-      <div class="manifesto-number"><strong>…</strong><span>NOTES<br />CONTINUE</span></div>
-      <div class="manifesto-copy"><p class="eyebrow">A SLOW ARCHIVE</p><h2>不赶着输出，<br />但保持<em>持续记录。</em></h2><p>文章会在内容成熟后逐步补全。比更新频率更重要的是，每一次发布都留下值得重读的东西。</p></div>
+    <div class="card-grid">
+      {notes.map(({ id, title, text }) => (
+        <article class="surface card" id={id}>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </article>
+      ))}
     </div>
   </section>
 </Layout>

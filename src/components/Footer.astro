@@ -3,31 +3,21 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
-  <div class="footer-shell">
-    <div class="footer-heading" data-reveal>
-      <p class="eyebrow light">KEEP IN TOUCH</p>
-      <h2>愿好奇心，<em>一直有回声。</em></h2>
-    </div>
-    <div class="footer-grid">
+  <div class="shell">
+    <div class="footer-main">
       <div>
-        <span class="footer-label">所在</span>
-        <p>沈阳农业大学<br />理学院</p>
+        <a class="footer-brand" href="/">红泥小火炉</a>
+        <p>沈阳农业大学理学院 · 中国沈阳</p>
       </div>
-      <div>
-        <span class="footer-label">探索</span>
-        <a href="/research">研究方向 ↗</a>
-        <a href="/projects">项目实践 ↗</a>
-        <a href="/blog">研究札记 ↗</a>
-      </div>
-      <div>
-        <span class="footer-label">坐标</span>
-        <p>41.8° N · 123.4° E<br />Shenyang, China</p>
-      </div>
+      <nav aria-label="页脚导航">
+        <a href="/research">研究</a>
+        <a href="/projects">项目</a>
+        <a href="/blog">札记</a>
+      </nav>
     </div>
     <div class="footer-bottom">
       <span>© {year} 红泥小火炉</span>
-      <a href="#main-content">回到顶部 ↑</a>
-      <span>用 Astro 构建</span>
+      <a href="#top">回到顶部</a>
     </div>
   </div>
 </footer>

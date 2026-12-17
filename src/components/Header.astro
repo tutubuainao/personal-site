@@ -10,15 +10,15 @@ const navItems = [
   { href: "/cv", label: "简历" },
 ];
 
-const currentPath = Astro.url.pathname;
-const isActive = (href: string) => href === "/" ? currentPath === "/" : currentPath.startsWith(href);
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isActive = (href: string) => currentPath === href;
 ---
 
-<header class="site-header" data-site-header>
+<header class="site-header">
   <div class="nav-shell">
     <a class="brand" href="/" aria-label="红泥小火炉，返回首页">
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span class="brand-text"><strong>红泥小火炉</strong><small>STATS · DATA · LIFE</small></span>
+      <strong>红泥小火炉</strong>
     </a>
 
     <nav class="desktop-nav" aria-label="主导航">
@@ -30,14 +30,14 @@ const isActive = (href: string) => href === "/" ? currentPath === "/" : currentP
     </nav>
 
     <details class="mobile-menu" data-menu>
-      <summary aria-label="打开导航">
+      <summary>
         <span>菜单</span>
         <i aria-hidden="true"></i>
       </summary>
       <nav aria-label="移动端导航">
-        {navItems.map((item, index) => (
+        {navItems.map((item) => (
           <a class:list={[{ active: isActive(item.href) }]} href={item.href} aria-current={isActive(item.href) ? "page" : undefined}>
-            <span>{String(index + 1).padStart(2, "0")}</span>{item.label}
+            {item.label}
           </a>
         ))}
       </nav>
