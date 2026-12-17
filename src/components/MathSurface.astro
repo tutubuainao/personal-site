@@ -1,6 +1,5 @@
-<div class="math-surface" data-mobius aria-label="旋转的莫比乌斯带数学模型">
-  <canvas aria-hidden="true"></canvas>
-  <div class="math-surface-label"><span>MÖBIUS SURFACE</span><span>x(u,v) · y(u,v) · z(u,v)</span></div>
+<div class="math-surface" data-mobius aria-hidden="true">
+  <canvas></canvas>
 </div>
 
 <script>
@@ -25,8 +24,6 @@
       height = rect.height;
       canvas.width = Math.max(1, Math.round(width * dpr));
       canvas.height = Math.max(1, Math.round(height * dpr));
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
 
@@ -58,7 +55,7 @@
     const drawLine = (points: Array<{ x: number; y: number; z: number }>, alpha: number, weight: number) => {
       context.beginPath();
       points.forEach((p, index) => index ? context.lineTo(p.x, p.y) : context.moveTo(p.x, p.y));
-      context.strokeStyle = `rgba(247, 237, 211, ${Math.min(alpha * 1.25, .72)})`;
+      context.strokeStyle = `rgba(220, 252, 230, ${Math.min(alpha * 1.6, .8)})`;
       context.lineWidth = weight + .16;
       context.shadowColor = "rgba(15, 39, 34, .3)";
       context.shadowBlur = 2;
@@ -87,7 +84,7 @@
       const marker = point((angle * 1.35) % (Math.PI * 2), 1);
       context.beginPath();
       context.arc(marker.x, marker.y, 3.2, 0, Math.PI * 2);
-      context.fillStyle = "rgba(176, 78, 52, .94)";
+      context.fillStyle = "#e7b39a";
       context.fill();
 
       if (!reduceMotion) {
@@ -96,10 +93,13 @@
       }
     };
 
-    const observer = new ResizeObserver(() => { resize(); draw(); });
-    observer.observe(root);
     resize();
     draw();
-    window.addEventListener("pagehide", () => cancelAnimationFrame(frame), { once: true });
+    const observer = new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      resize();
+      draw();
+    });
+    observer.observe(root);
   });
 </script>
